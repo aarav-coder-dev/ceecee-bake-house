@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEE CEE Bake House | Thrikkakara</title>
+    <meta name="description" content="Freshly Baked Happiness, Every Day. Premium Bakery & Cake Shop in Thrikkakara, Kochi.">
+    
+    <!-- Google Fonts: Playfair Display (Serif for elegance) and Outfit (Sans-serif for modern minimal feel) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">CEE CEE</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#specialties">Specialties</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="https://wa.me/917947422379" class="nav-cta" target="_blank">Order Now</a>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <!-- Background image will be set in CSS (using images/shop-front.jpg) -->
+        <div class="hero-content fade-in-up">
+            <h1>Freshly Baked Happiness,<br>Every Day</h1>
+            <p>Experience the finest pastries, cakes, and snacks in Thrikkakara.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="https://wa.me/917947422379" target="_blank" class="btn btn-outline">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container about-container">
+            <div class="about-text fade-in-left">
+                <h2>Our Story</h2>
+                <p>Welcome to CEE CEE Bake House, located in the heart of Thrikkakara, Kochi. We believe that every bite should tell a story of quality, freshness, and dedication. Our journey started with a simple passion: to bake happiness every day for our local community.</p>
+                <p>Rated highly for our pleasant ambience, good service, and fresh taste, we strive to offer a premium yet friendly local bakery experience. Whether it's a quiet morning coffee or a grand celebration, we have something special for you.</p>
+            </div>
+            <div class="about-image fade-in-right">
+                <img src="images/interior-wide.jpg" alt="Inside CEE CEE Bake House" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section id="specialties" class="specialties-section section-padding bg-light">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>Why Choose Us</h2>
+                <p>The secret behind our 4.0 star rating.</p>
+            </div>
+            <div class="specialties-grid">
+                <div class="specialty-card fade-in-up" style="transition-delay: 0.1s;">
+                    <h3>Freshly Baked Daily</h3>
+                    <p>We start early to ensure our shelves are stocked with warm, freshly baked goods every single morning. No compromises.</p>
+                </div>
+                <div class="specialty-card fade-in-up" style="transition-delay: 0.2s;">
+                    <h3>Customer Favorites</h3>
+                    <p>From our signature pastries to traditional Kerala snacks, our menu is crafted based on what our community loves most.</p>
+                </div>
+                <div class="specialty-card fade-in-up" style="transition-delay: 0.3s;">
+                    <h3>Perfect for Celebrations</h3>
+                    <p>Our custom cakes add that premium touch to your birthdays, anniversaries, and all special moments in life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section section-padding">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>Our Menu</h2>
+                <p>Handcrafted delicacies with premium ingredients. (₹200–₹400 for two)</p>
+            </div>
+            
+            <div class="menu-categories fade-in-up">
+                <button class="menu-btn active" data-filter="all">All</button>
+                <button class="menu-btn" data-filter="cakes">Cakes</button>
+                <button class="menu-btn" data-filter="pastries">Pastries</button>
+                <button class="menu-btn" data-filter="snacks">Snacks</button>
+                <button class="menu-btn" data-filter="beverages">Beverages</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Pastries -->
+                <div class="menu-item pastries fade-in-up">
+                    <div class="menu-item-img">
+                        <img src="images/pastries-display.jpg" alt="Assorted Pastries" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Signature Puffs & Rolls</h3>
+                        <p>Flaky, buttery perfection filled with savory delights.</p>
+                        <span class="price">From ₹40</span>
+                    </div>
+                </div>
+                <div class="menu-item pastries fade-in-up">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=600&auto=format&fit=crop" alt="Chocolate Croissant" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Chocolate Croissant</h3>
+                        <p>Crispy outside, rich dark chocolate inside.</p>
+                        <span class="price">₹80</span>
+                    </div>
+                </div>
+                <!-- Cakes -->
+                <div class="menu-item cakes fade-in-up">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop" alt="Black Forest Cake" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Black Forest Cake</h3>
+                        <p>Classic delight with fresh cream and cherries.</p>
+                        <span class="price">₹450/kg</span>
+                    </div>
+                </div>
+                <div class="menu-item cakes fade-in-up">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1557308536-ee471ef2c390?q=80&w=600&auto=format&fit=crop" alt="Red Velvet" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Red Velvet Slice</h3>
+                        <p>Soft sponge with cream cheese frosting.</p>
+                        <span class="price">₹120</span>
+                    </div>
+                </div>
+                <!-- Snacks -->
+                <div class="menu-item snacks fade-in-up">
+                    <div class="menu-item-img">
+                        <img src="images/interior-shelves.jpg" alt="Packaged Breads & Snacks" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Fresh Breads & Cookies</h3>
+                        <p>Perfect companions for your evening tea.</p>
+                        <span class="price">From ₹50</span>
+                    </div>
+                </div>
+                <!-- Beverages -->
+                <div class="menu-item beverages fade-in-up">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=600&auto=format&fit=crop" alt="Hot Coffee" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <h3>Cappuccino</h3>
+                        <p>Rich espresso blended with steamed milk.</p>
+                        <span class="price">₹100</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section section-padding bg-dark text-light">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>What They Say</h2>
+                <div class="rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span class="empty">★</span>
+                    <p>4.0 out of 5 based on 81 reviews</p>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card fade-in-up" style="transition-delay: 0.1s;">
+                    <p class="review-text">"Excellent quality and very fresh pastries! The ambience is so cozy and inviting. A great spot in Thrikkakara."</p>
+                    <p class="review-author">- Anjali M.</p>
+                </div>
+                <div class="review-card fade-in-up" style="transition-delay: 0.2s;">
+                    <p class="review-text">"Good service and tasty snacks. Their signature cakes are a must-try for any celebration. Premium feel but reasonable prices."</p>
+                    <p class="review-author">- Rahul S.</p>
+                </div>
+                <div class="review-card fade-in-up" style="transition-delay: 0.3s;">
+                    <p class="review-text">"Loved the fresh breads and the coffee. The lighting inside makes it such a pleasant place to sit and chat."</p>
+                    <p class="review-author">- Meera T.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section section-padding">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>Moments & Bakes</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in-up"><img src="images/shop-front.jpg" alt="Shop Front" loading="lazy"></div>
+                <div class="gallery-item fade-in-up"><img src="images/pastries-display.jpg" alt="Pastries Display" loading="lazy"></div>
+                <div class="gallery-item fade-in-up"><img src="images/interior-shelves.jpg" alt="Interior Shelves" loading="lazy"></div>
+                <div class="gallery-item fade-in-up"><img src="images/interior-wide.jpg" alt="Hexagon Ceiling Lights" loading="lazy"></div>
+                <!-- A few high quality unsplash fallbacks to pad the gallery grid -->
+                <div class="gallery-item fade-in-up"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=800&auto=format&fit=crop" alt="Baking Process" loading="lazy"></div>
+                <div class="gallery-item fade-in-up"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800&auto=format&fit=crop" alt="Fresh Bread" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section section-padding bg-accent">
+        <div class="container cta-container fade-in-up">
+            <h2>Order Your Favorite Treat Today</h2>
+            <p>Skip the line and place your order directly via WhatsApp or call us.</p>
+            <a href="https://wa.me/917947422379" target="_blank" class="btn btn-dark">Order via WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>CEE CEE Bake House</h3>
+                <p>Premium Bakery & Cake Shop in Thrikkakara, crafting fresh delights every day.</p>
+                <div class="social-links">
+                    <a href="#">IG</a>
+                    <a href="#">FB</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>📍 Thrikkakara, Kochi, Kerala</p>
+                <p>📞 +91 79474 22379</p>
+                <p>🕒 Open till 11:00 PM</p>
+            </div>
+            <div class="footer-map">
+                <!-- Dummy Google Maps Embed (Replace src with actual Maps Embed URL) -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.8471556094254!2d76.3268884!3d10.0294329!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDAxJzQ2LjAiTiA3NsKwMTknMzYuOCJF!5e0!3m2!1sen!2sin!4v1614000000000!5m2!1sen!2sin" width="100%" height="200" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CEE CEE Bake House Thrikkakara. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
